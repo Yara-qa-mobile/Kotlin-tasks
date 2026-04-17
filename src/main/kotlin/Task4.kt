@@ -1,9 +1,9 @@
 fun main () {
-    println("printWithFor(3):")
+    println("FOR:")
     printWithFor(3)
-    println("printWithWhile(3):")
+    println("WHILE:")
     printWithWhile(3)
-    println("printWithRepeat(3):")
+    println("REPEAT:")
     printWithRepeat(3)
 }
 
